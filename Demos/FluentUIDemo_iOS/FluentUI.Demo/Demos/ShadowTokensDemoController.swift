@@ -116,6 +116,8 @@ extension FluentTheme.ShadowToken: @retroactive CaseIterable {
             return "Shadow28"
         case .shadow64:
             return "Shadow64"
+        @unknown default:
+            return "Unknown"
         }
     }
 }

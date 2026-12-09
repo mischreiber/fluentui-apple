@@ -285,6 +285,8 @@ class NavigationControllerDemoController: DemoController {
                 newStyle = .system
             case .system, .gradient:
                 newStyle = .custom
+            @unknown default:
+                newStyle = .default
             }
 
             navigationItem.fluentConfiguration.navigationBarStyle = newStyle

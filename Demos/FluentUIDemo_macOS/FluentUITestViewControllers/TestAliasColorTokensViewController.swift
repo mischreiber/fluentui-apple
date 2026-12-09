@@ -372,6 +372,8 @@ extension FluentTheme.ColorToken {
             return "PresenceAvailable"
         case .presenceOof:
             return "PresenceOof"
+        @unknown default:
+            return "Unknown"
         }
     }
 
@@ -479,6 +481,8 @@ extension FluentTheme.ColorToken {
              .presenceAvailable,
              .presenceOof:
             return fluentTheme.swiftUIColor(.foregroundLightStatic)
+        @unknown default:
+            return fluentTheme.swiftUIColor(.foreground1)
         }
     }
 }

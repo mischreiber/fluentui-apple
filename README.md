@@ -25,6 +25,12 @@ dependencies: [
 ],
 ```
 
+#### Building for distribution
+
+Regular builds through `scripts/xcodebuild_wrapper.sh`, including the existing CI jobs, enable `BUILD_LIBRARY_FOR_DISTRIBUTION=YES` to validate library evolution and generated Swift module interfaces.
+
+The iOS demo app does not emit a module interface because it uses an Objective-C bridging header. The FluentUI libraries still emit and verify their interfaces.
+
 ### Import and use FluentUI
 
 After the framework has been added you can import the module to use it:

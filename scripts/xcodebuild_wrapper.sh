@@ -20,6 +20,7 @@ function invoke_xcodebuild()
         -configuration "$4" \
         -sdk "$5" \
         "${@:6}" \
+        BUILD_LIBRARY_FOR_DISTRIBUTION=YES \
         CODE_SIGNING_ALLOWED=NO
     
     return $?

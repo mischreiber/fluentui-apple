@@ -25,7 +25,7 @@ class TestTypographyViewController: NSViewController {
 @MainActor private let fluentTheme = FluentTheme()
 
 extension FluentTheme.TypographyToken: @retroactive CaseIterable {
-	public static let allCases: [FluentTheme.TypographyToken] = [
+	nonisolated public static let allCases: [FluentTheme.TypographyToken] = [
 		.display,
 		.largeTitle,
 		.title1,
@@ -69,6 +69,8 @@ extension FluentTheme.TypographyToken: @retroactive CaseIterable {
 			return "Caption 2 Strong"
 		case .caption2:
 			return "Caption 2"
+		@unknown default:
+			return "Unknown"
 		}
 	}
 }

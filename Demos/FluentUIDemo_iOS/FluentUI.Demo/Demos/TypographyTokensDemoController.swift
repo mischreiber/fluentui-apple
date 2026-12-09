@@ -91,6 +91,8 @@ extension FluentTheme.TypographyToken: @retroactive CaseIterable {
             return "Caption 2 Strong"
         case .caption2:
             return "Caption 2"
+        @unknown default:
+            return "Unknown"
         }
     }
 }

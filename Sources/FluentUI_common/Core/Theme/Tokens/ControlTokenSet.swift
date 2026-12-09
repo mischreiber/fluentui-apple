@@ -348,7 +348,7 @@ public enum ControlTokenValue {
 }
 
 #if DEBUG
-extension ControlTokenValue: CustomStringConvertible {
+extension ControlTokenValue: @MainActor CustomStringConvertible {
     /// Handy debug-only description for logging these values.
     public var description: String {
         switch self {
