@@ -30,7 +30,7 @@ $XCODEBUILD_WRAPPER_LOCATION macos_build FluentUITestApp-macOS Release build tes
 handle_exit_code
 
 echo "Building and Testing macOS Testapp Debug"
-$XCODEBUILD_WRAPPER_LOCATION macos_build FluentUITestApp-macOS Debug build test -destination "platform=macOS,arch=x86_64"
+$XCODEBUILD_WRAPPER_LOCATION macos_build FluentUITestApp-macOS Debug build test -destination "platform=macOS,arch=arm64"
 handle_exit_code
 
 echo "Building iOS Static Lib Debug Simulator"
@@ -62,7 +62,7 @@ $XCODEBUILD_WRAPPER_LOCATION ios_simulator_build Demo.Development Release build
 handle_exit_code
 
 echo "Building and Testing iOS Testapp Debug Simulator"
-$XCODEBUILD_WRAPPER_LOCATION ios_simulator_build Demo.Development Debug build test -destination "platform=iOS Simulator,name=iPhone 17 Pro" -test-iterations "2" -retry-tests-on-failure
+$XCODEBUILD_WRAPPER_LOCATION ios_simulator_build Demo.Development Debug build test -destination "platform=iOS Simulator,name=iPhone 18 Pro,OS=27.2" -test-iterations "2" -retry-tests-on-failure
 handle_exit_code
 
 echo "Building iOS Testapp Debug Device"
